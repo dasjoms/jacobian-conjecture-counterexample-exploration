@@ -1,3 +1,12 @@
+> **Status update, 4 Aug 2026.** Theorem A of this note ("If SQFREE ∧ T1 ∧ T2 then no
+> fiber of F_p is powerful") and the wall-bookkeeping below are retained as the
+> exploratory record (21–28 Jul 2026). The conjectures referenced here are now settled:
+> **T2 is proved for all d ≥ 4**, SQFREE is **proved for all d ≥ 2** (Theorem N1,
+> `corollary-s/docs/N1_SQFREE_ALL_D.md`), T1 is certified at all odd d ≤ 25, and the
+> resulting surjectivity theorem (Corollary S: **every odd n ≥ 5** incl. n = 13, and
+> every even 6 ≤ n ≤ 26) is frozen at [`corollary-s/`](corollary-s/). See that
+> directory for the proof-level document; this note is no longer load-bearing.
+
 # Lab Notes · Note 22 · THE THRESHOLD DECK 🂡
 ### *(flagship consolidation — the reviewer's P1: the surjectivity theorem, shipped)*
 

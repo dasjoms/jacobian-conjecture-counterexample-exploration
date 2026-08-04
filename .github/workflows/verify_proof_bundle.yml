@@ -1,0 +1,24 @@
+# Repo-ROOT CI workflow for the release layout (bundle lives in corollary-s/).
+# Place at: .github/workflows/verify-proof-bundle.yml  (repo root).
+# Reruns the ~85 s quick confidence pass on every push/PR.
+# NOTE: the bundle's own copy inside corollary-s/.github/ is inert — GitHub only
+# reads workflows from the repo root. The only change vs the bundled copy is the
+# working directory in the verification step.
+name: verify-proof-bundle
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quick-tier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the single dependency
+        run: pip install "sympy==1.14.0"
+      - name: Quick verification pass
+        run: cd corollary-s && bash verify_quick.sh

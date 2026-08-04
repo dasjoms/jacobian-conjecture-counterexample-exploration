@@ -1,0 +1,20 @@
+# Drop this .github tree into the repository root to enable CI for the bundle.
+# It reruns the ~85 s quick confidence pass on every push/PR.
+name: verify-proof-bundle
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quick-tier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the single dependency
+        run: pip install "sympy==1.14.0"
+      - name: Quick verification pass
+        run: bash verify_quick.sh

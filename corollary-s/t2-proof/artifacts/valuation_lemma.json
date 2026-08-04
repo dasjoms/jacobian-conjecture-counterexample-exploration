@@ -1,0 +1,98 @@
+{
+  "formal_group_formula": "v((1+u)^N-1)=min_{0<=i<=q}(q-i+ell^i*v(u)) away from critical slopes",
+  "applications_scan": {
+    "limit": 100000,
+    "records_checked": 366043,
+    "bad_records": [],
+    "examples": [
+      {
+        "side": "d",
+        "d": 61,
+        "ell": 61,
+        "q": 1,
+        "w": "1/58",
+        "minimum": "59/58"
+      },
+      {
+        "side": "d+1",
+        "d": 61,
+        "ell": 31,
+        "q": 1,
+        "w": "2/59",
+        "minimum": "61/59"
+      },
+      {
+        "side": "d",
+        "d": 62,
+        "ell": 31,
+        "q": 1,
+        "w": "1/59",
+        "minimum": "31/59"
+      },
+      {
+        "side": "d+1",
+        "d": 62,
+        "ell": 7,
+        "q": 1,
+        "w": "1/30",
+        "minimum": "7/30"
+      },
+      {
+        "side": "d",
+        "d": 63,
+        "ell": 7,
+        "q": 1,
+        "w": "1/60",
+        "minimum": "7/60"
+      },
+      {
+        "side": "d+1",
+        "d": 64,
+        "ell": 5,
+        "q": 1,
+        "w": "1/31",
+        "minimum": "5/31"
+      },
+      {
+        "side": "d+1",
+        "d": 64,
+        "ell": 13,
+        "q": 1,
+        "w": "1/31",
+        "minimum": "13/31"
+      },
+      {
+        "side": "d+1",
+        "d": 65,
+        "ell": 11,
+        "q": 1,
+        "w": "2/63",
+        "minimum": "22/63"
+      },
+      {
+        "side": "d+1",
+        "d": 66,
+        "ell": 67,
+        "q": 1,
+        "w": "1/32",
+        "minimum": "33/32"
+      },
+      {
+        "side": "d+1",
+        "d": 67,
+        "ell": 17,
+        "q": 1,
+        "w": "2/65",
+        "minimum": "34/65"
+      }
+    ]
+  },
+  "binomial_minimum_example": {
+    "d": 20,
+    "ell": 5,
+    "q": 1,
+    "w": "1/17",
+    "min_k": 5,
+    "min_value": "5/17"
+  }
+}

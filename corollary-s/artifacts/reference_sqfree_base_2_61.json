@@ -1,0 +1,11 @@
+{
+ "all_gcd_one": true,
+ "captured": "2026-07-31",
+ "certificate": "gcd(p_prime_d, p_prime2_d) = 1 over Q for all d = 2..61",
+ "exceptions": [],
+ "range": [
+  2,
+  61
+ ],
+ "source": "sympy recomputation identical to verification_scripts/check_sqfree_holes.py (extended by d=61)"
+}

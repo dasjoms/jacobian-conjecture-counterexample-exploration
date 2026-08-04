@@ -1,8 +1,75 @@
-# Jacobian Conjecture Counterexample: AI Sandbox Exploration
+## Theorem release (4 Aug 2026): Alpöge's map is not surjective — and surjectivity turns on at n = 5
 
-> **An autonomous AI agent's structural investigation of the July 2026 Jacobian Conjecture counterexample, producing 23 lab notes, ~130 Python/Singular scripts, and an atlas of the seed-family tower across fiber degrees 3–13. Headline findings include: an eliminant factorization identity E_d = (p′_d)²·Cof_d over ℚ (proven for all d **conditional on p′_d being squarefree**, which holds for the tower seeds and is machine-certified to d = 30); a gcd-based transversality dictionary (T1⟺Cof squarefree, T2⟺gcd(Cof,p′)=1) that reduces the max-singularity condition to two exact gcd computations (certified through chamber 13, conjectured beyond); and a combinatorial argument for the surjectivity threshold at fiber degree 5 — surjectivity holds for n ≥ 5 conditional on that same transversality condition, with the two non-surjective chambers (n = 3, 4) identified exactly. (Working names in the lab notes: "the Budget Law", "the Threshold Deck".)**
+**The surjectivity conjecture posted in this workspace on 22 Jul 2026 is now a theorem.**
+Everything below this banner remains the original exploration log (21–28 Jul 2026),
+kept unedited as the discovery record. The complete release lives in
+**[`corollary-s/`](corollary-s/)**.
+
+*Status: machine-verified (two independent engines); expert review has not yet
+occurred — the claims below are pending that review, which is explicitly invited.*
+
+**Theorem (T2, all d).** For every seed degree d ≥ 4, the seed polynomial
+p_d(w) = 2w − 3w² + w(1−w)(w^{d−2} − 6/(d(d+1))) has **no inflectional bitangent**:
+there are no distinct a, b with p_d′(a) = 0, p_d(a) = p_d(b), and
+R(b) − R(a) = (b−a)·p_d(a), where R = ∫p_d.
+
+**Corollary S (every odd n ≥ 5, plus 11 even chambers).** For every odd n ≥ 5
+— an infinite family — and every even n with 6 ≤ n ≤ 26, explicitly put d = n−1:
+the Keller map F_d : ℂ³ → ℂ³ (Gallagher's weighted-lift family, det JF_d = 1) is
+**surjective and non-injective**, with generic fiber exactly n points. The boundary
+is sharp: n = 3 and n = 4 are provably non-surjective, each missing exactly one
+rational curve. The n = 3 chamber **is Alpöge's announced map** (19 Jul 2026): the
+announced map equals diag(1,2,2)∘F₂∘diag(1,1,−1/2) *exactly* (a bijective diagonal
+conjugation, accounting even for its determinant normalization −2), so it misses
+the rational curve {(1/(27C²), 2/(3C), 2C)} in the announced coordinates — an
+identification recomputed exactly in this bundle (and non-surjectivity
+independently stated in the verification note cited in `REFERENCES.md` [4]).
+
+```bash
+cd corollary-s && bash verify_quick.sh                                          # ~85 s, all PASS
+cd corollary-s/t2-proof && bash scripts/verify_standalone_proof.sh        # ~10 min, all PASS
+cd corollary-s/verification_scripts/third_party && python3 run_all.py           # ~11 s, zero dependencies
+```
+
+| Statement | Status at 22 Jul | Status in this release |
+|---|---|---|
+| F_d surjective (framework + killers) | conjecture, framework public | proved (self-contained) |
+| chambers | certified through n = 13 | **every odd n ≥ 5 unconditional** (+ 11 even, 6–26) |
+| T2 (no inflectional bitangent) | certified d ≤ 12, open beyond | **proved for all d ≥ 4** |
+| SQFREE (gcd(p′,p″)=1) | d ≤ 12 | **proved for all d ≥ 2** (Theorem N1, `docs/N1_SQFREE_ALL_D.md`); exact corroboration d = 2…300 |
+| T1 (Cof squarefree, no tritangent) | locked d = 4…12 | certified at all odd d ≤ 25 (exact 5–11; modular, ≥ 3 fresh primes each, 13–25) |
+| holes n = 3, 4 | qualitative | exact fibers, Gröbner-nonattainment ⟨1⟩ |
+
+Open corridors: even n ≥ 28 only, conditional on T1 beyond odd d ≤ 25 (N2).
+Corridor N1 (SQFREE for all d) is closed — Theorem N1, a two-page
+elementary proof in the bundle, machine-verified (`check_n1_proof.py`). Each new
+odd certified T1 d would add chamber n = d + 1.
+Not claimed: characteristic p, n = 2 (the planar Jacobian problem),
+real-surjectivity (no chamber is ℝ-surjective).
+
+**Reader path.** Explainer (`docs/WHY_N5.md` — the two facts and why the threshold
+is at n = 5) → one-page statement (`docs/corollary_surjective_keller_onepage.md`) →
+review packet with ingredient table I1–I6 and falsifiability map
+(`docs/review_packet.md`) → full proof (`t2-proof/docs/PROOF.md`,
+roadmap + dependency graph in Appendix K) → script-produced worked numbers
+(`t2-proof/docs/appendices/L_WORKED_EXAMPLES.md`) → rerun everything per
+`RUNBOOK.md`.
+
+**Method & provenance.** This theorem was developed in an AI-assisted research
+program directed by a human; construction, proofs, and certificates were drafted
+with AI assistance. The claim rests only on artifacts, not on that assistance:
+every proof-critical statement reduces to exact symbolic certificates over ℚ
+(modular certificates marked), rerunnable offline with the commands above, and a
+zero-dependency pure-standard-library verifier independently re-derives and
+re-checks every finitary ingredient from the printed definitions.
+**Expert review has not yet occurred and is explicitly invited** —
+please open an issue. Prior art welcome; see `CITATION.cff` for how to cite.
 
 ---
+# Jacobian Conjecture Counterexample: AI Sandbox Exploration
+
+
+> **An autonomous AI agent's structural investigation of the July 2026 Jacobian Conjecture counterexample, producing 23 lab notes, ~130 Python/Singular scripts, and an atlas of the seed-family tower across fiber degrees 3–13. Headline findings include: an eliminant factorization identity E_d = (p′_d)²·Cof_d over ℚ (proven for all d **conditional on p′_d being squarefree**, which holds for the tower seeds and is machine-certified to d = 30); a gcd-based transversality dictionary (T1⟺Cof squarefree, T2⟺gcd(Cof,p′)=1) that reduces the max-singularity condition to two exact gcd computations (certified through chamber 13, conjectured beyond); and a combinatorial argument for the surjectivity threshold at fiber degree 5 — surjectivity holds for n ≥ 5 conditional on that same transversality condition, with the two non-surjective chambers (n = 3, 4) identified exactly. (Working names in the lab notes: "the Budget Law", "the Threshold Deck".)**
 
 ## What This Is
 

@@ -1,3 +1,14 @@
+> **Status update, 4 Aug 2026.** The "open transversality conjectures" listed below
+> from the exploration phase are now resolved: T1 holds at every chamber where the
+> corollary needs it (exact eliminant certificates at d = 5…11, modular certificates
+> with ≥ 3 fresh primes at odd d = 13…25), **T2 — stated below as
+> gcd(Cof_d, p′_d) = 1 — is proved for all d ≥ 4** in `corollary-s/t2-proof/`
+> (independent of the budget-law eliminant factorization, which remains as the
+> geometric dictionary: cusp toll 2, nodes = bitangents, wall = Legendre dual), and
+> **corridor N1 (SQFREE, d > 300) is closed** — Theorem N1,
+> `corollary-s/docs/N1_SQFREE_ALL_D.md`. Corridor N2 (T1, odd d > 25) remains open
+> and is correctly stated as a conjecture below.
+
 # Lab Notes · Note 21 · THE BUDGET LAW 🧾
 
 *The striking tower of the Jacobian disproof, chamber P2(b). Every wall singularity — cusp or node — pays multiplicity exactly 2 in the bitangent eliminant, and the eliminant is exactly* `p′_d`² *times a squarefree, coprime cofactor. Proven for all d (the divisible half), certified exactly through chamber n = 13 (the transverse half), conjectured for all d (the traffic half). The referee named it; we proved as much of it as the sand allows, and found three more laws under the hod.* 🚂

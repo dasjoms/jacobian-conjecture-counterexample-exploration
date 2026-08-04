@@ -1,0 +1,25 @@
+# Scheduled tier: the full ~10-minute definition-level certificate suite plus
+# the regeneration tier, nightly and on demand. The ~80 s quick pass on
+# push/PR lives in verify.yml.
+name: standalone-proof-suite
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # nightly, off-peak
+  workflow_dispatch: # manual trigger
+
+jobs:
+  standalone-tier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the single dependency
+        run: pip install "sympy==1.14.0"
+      - name: Standalone certificate checks (~10 min)
+        run: cd t2-proof && bash scripts/verify_standalone_proof.sh
+      - name: Regeneration tier (byte-identity gate)
+        run: cd t2-proof && bash scripts/verify_regeneration.sh

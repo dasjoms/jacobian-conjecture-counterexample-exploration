@@ -1,0 +1,27 @@
+{
+ "overall": "THIRD_PARTY_VERIFY_PASS",
+ "sections": {
+  "A0": {
+   "ok": true
+  },
+  "A1": {
+   "ok": true
+  },
+  "A2": {
+   "ok": true
+  },
+  "A3": {
+   "ok": true
+  },
+  "A4": {
+   "ok": true
+  },
+  "A5": {
+   "ok": true
+  },
+  "SELFTEST": {
+   "ok": true
+  }
+ },
+ "verifier": "verification_scripts/third_party (pure Python stdlib, zero dependencies)"
+}

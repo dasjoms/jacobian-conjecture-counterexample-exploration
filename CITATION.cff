@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite both the software repository and the theorem release."
+title: "Surjective non-injective Keller maps on C^3: Corollary S for every odd n >= 5 plus 11 even chambers, and the all-d inflectional-bitangent theorem (T2)"
+authors:
+  - family-names: Stein
+    given-names: Jonas Alexander
+    orcid: "https://orcid.org/0009-0000-2858-5563"
+date-released: 2026-08-04
+version: v2.0.0-corollary-s
+url: "https://github.com/dasjoms/jacobian-conjecture-counterexample-exploration"
+repository-code: "https://github.com/dasjoms/jacobian-conjecture-counterexample-exploration"
+keywords:
+  - Jacobian conjecture
+  - Keller map
+  - surjective non-injective polynomial map
+  - algebraic geometry
+  - computer-verified proof
+  - AI-assisted research
+license: MIT
+abstract: >
+  Proof that for every odd n >= 5 and every even n with 6 <= n <= 26
+  the explicitly displayed Keller map F_{n-1}: C^3 -> C^3 (Gallagher's weighted-lift
+  family, det JF = 1) is surjective and non-injective with generic fiber exactly
+  n points (Corollary S; an infinite odd family plus 11 even chambers), resting on
+  the new theorem T2 that the seed polynomial p_d has no inflectional bitangent for
+  any d >= 4, and on Theorem N1 (p_d' squarefree for every d >= 2, corridor N1
+  closed 3 Aug 2026). All proof-critical claims are certified by rerunnable exact
+  symbolic computation and independently re-verified by a zero-dependency
+  standard-library engine.
+notes: >
+  Constructed and proved in an AI-assisted research program directed by the
+  repository owner. Human expert verification invited at the time of release.
+  Seed counterexample: L. Alpöge with Fable 5 (Jul 2026); family: A. Gallagher
+  (Jul 2026, doi:10.5281/zenodo.21479195).
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX
+#     description: "Archived release on Zenodo (concept DOI — always latest version)"

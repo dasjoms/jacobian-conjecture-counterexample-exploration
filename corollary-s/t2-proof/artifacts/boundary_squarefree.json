@@ -1,0 +1,93 @@
+{
+  "finite_squarefree_checks": [
+    {
+      "d": 2,
+      "degree_p": 2,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 3,
+      "degree_p": 3,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 4,
+      "degree_p": 4,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 5,
+      "degree_p": 5,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 6,
+      "degree_p": 6,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 7,
+      "degree_p": 7,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 8,
+      "degree_p": 8,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 9,
+      "degree_p": 9,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 10,
+      "degree_p": 10,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 11,
+      "degree_p": 11,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 12,
+      "degree_p": 12,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 13,
+      "degree_p": 13,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 14,
+      "degree_p": 14,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    },
+    {
+      "d": 15,
+      "degree_p": 15,
+      "gcd_degree": 0,
+      "gcd_is_one": true
+    }
+  ],
+  "b_equals_one": {
+    "Z_denominator": "2*(a*r - 1)*(3*D**2*a - D**2 + 3*D*a - D - 6*a + 3)",
+    "Q1_at_b_equals_one": "(1 - D)*(a - 1)**2*(3*D**2*a + D**2 + D - 12*a)/a**2",
+    "forced_a": "-D*(D+1)/(3*(D**2-4))"
+  }
+}

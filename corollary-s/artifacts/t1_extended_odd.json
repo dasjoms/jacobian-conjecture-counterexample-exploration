@@ -1,0 +1,120 @@
+{
+ "bad_reduction_note": "isolated primes where the modular squarefreeness test fails although degrees are preserved (prime divides Disc(Cof) or Res(Cof, p')); Q-verdict unaffected",
+ "certificate": "T1 extended: Cof_d squarefree and gcd(Cof_d, p'_d)=1 for all odd d = 13..25",
+ "combination_with_base_range": "with check_t1_exact.py (d=5,7,9,11 exact): T1 certified at all odd d = 5..25; even chambers n = 6..26 unconditional",
+ "degrees": {
+  "testing_range": [
+   13,
+   15,
+   17,
+   19,
+   21,
+   23,
+   25
+  ]
+ },
+ "eliminant": "E_d(t2) = Res_{t1}(A12, B12) = p'_d * Cof_d; A12, B12 the first/second divided differences of the seed",
+ "per_d": {
+  "13": {
+   "deg_Cof": 132,
+   "deg_E": 144,
+   "max_wall_ms_per_prime": 471,
+   "success_primes": [
+    1013,
+    1019,
+    1021,
+    1031,
+    1033,
+    1039
+   ]
+  },
+  "15": {
+   "bad_reduction_primes": [
+    1013
+   ],
+   "deg_Cof": 182,
+   "deg_E": 196,
+   "max_wall_ms_per_prime": 810,
+   "success_primes": [
+    1019,
+    1021,
+    1031,
+    1033,
+    1039
+   ]
+  },
+  "17": {
+   "deg_Cof": 240,
+   "deg_E": 256,
+   "max_wall_ms_per_prime": 1258,
+   "success_primes": [
+    1013,
+    1019,
+    1021,
+    1031,
+    1033,
+    1039
+   ]
+  },
+  "19": {
+   "bad_reduction_primes": [
+    1031
+   ],
+   "deg_Cof": 306,
+   "deg_E": 324,
+   "max_wall_ms_per_prime": 2079,
+   "success_primes": [
+    1013,
+    1019,
+    1021,
+    1033,
+    1039
+   ]
+  },
+  "21": {
+   "deg_Cof": 380,
+   "deg_E": 400,
+   "max_wall_ms_per_prime": 2919,
+   "success_primes": [
+    1013,
+    1019,
+    1021,
+    1031,
+    1033,
+    1039
+   ]
+  },
+  "23": {
+   "deg_Cof": 462,
+   "deg_E": 484,
+   "max_wall_ms_per_prime": 3743,
+   "success_primes": [
+    1013,
+    1019,
+    1021,
+    1031,
+    1033,
+    1039
+   ]
+  },
+  "25": {
+   "deg_Cof": 552,
+   "deg_E": 576,
+   "max_wall_ms_per_prime": 5129,
+   "success_primes": [
+    1013,
+    1019,
+    1021,
+    1031,
+    1033,
+    1039
+   ]
+  }
+ },
+ "rigor": "one success prime per d already suffices (degree-preserving reduction); >=3 per d recorded for redundancy",
+ "sources": {
+  "jsonl_sha256": "98c13f35e6090591901654d9342ea856abe7a0da3d9d27c5a285a3a694756af6",
+  "record_count": 42,
+  "script": "verification_scripts/extended/t1_extended_mod.py"
+ }
+}

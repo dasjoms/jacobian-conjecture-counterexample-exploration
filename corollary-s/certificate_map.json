@@ -1,0 +1,204 @@
+{
+ "purpose": "ingredient-level navigation: every load-bearing statement -> verifying script(s) -> frozen artifact (if any) -> document section where it is consumed",
+ "generated": "2026-08-02",
+ "environment": {
+  "python": "3.13",
+  "sympy": "1.14.0",
+  "second_engine": "pure stdlib (verification_scripts/third_party)"
+ },
+ "map": [
+  {
+   "ingredient": "I1: F_d polynomial, det JF_d = 1, generic fiber degree d+1 (all d >= 2)",
+   "scripts": [
+    "verification_scripts/generic_I1.py",
+    "verification_scripts/check_keller2.py",
+    "verification_scripts/check_keller3.py",
+    "verification_scripts/check_maps.py"
+   ],
+   "second_engine": "verification_scripts/third_party/a1_det_jf.py (A1)",
+   "artifacts": [],
+   "docs": [
+    "docs/corollary_surjective_keller_onepage.md §2 [H1]",
+    "docs/review_packet.md I1 row",
+    "t2-proof/docs/PROOF.md §1"
+   ]
+  },
+  {
+   "ingredient": "T2 (all d >= 4): no inflectional bitangent for p_d",
+   "scripts": [
+    "t2-proof/scripts/verify_standalone_proof.sh",
+    "t2-proof/scripts/verify_finite_modular_certificates.py",
+    "t2-proof/scripts/verify_gcd_certificate_artifact.py",
+    "t2-proof/scripts/verify_appendix_supplements.py",
+    "t2-proof/scripts/check_t2_flex_locus.py",
+    "t2-proof/scripts/boundary_squarefree.py",
+    "t2-proof/scripts/local_certificates.py",
+    "t2-proof/scripts/valuation_lemma.py",
+    "t2-proof/scripts/verify_local_identity_certificates.py",
+    "verification_scripts/check_gcd_cof_pprime.py"
+   ],
+   "second_engine": "verification_scripts/third_party/run_all.py (A0: 554 Bezout identities; A4: displayed identities)",
+   "artifacts": [
+    "t2-proof/artifacts/finite_modular_certificates_4_60.json",
+    "t2-proof/artifacts/boundary_squarefree.json",
+    "t2-proof/artifacts/local_certificates.json",
+    "t2-proof/artifacts/valuation_lemma.json",
+    "t2-proof/artifacts/finite_base_4_20.json",
+    "t2-proof/artifacts/finite_base_21_60.json"
+   ],
+   "docs": [
+    "t2-proof/docs/PROOF.md (all)",
+    "t2-proof/docs/appendices/J_CERTIFICATE_MANIFEST.md",
+    "docs/review_packet.md §5"
+   ]
+  },
+  {
+   "ingredient": "SQFREE all d: gcd(p'_d, p''_d) = 1 for every d >= 2 (Theorem N1; corridor N1 closed 3 Aug 2026; marker N1_PROOF_CHECKS_PASS, ~4 s)",
+   "scripts": [
+    "verification_scripts/check_n1_proof.py"
+   ],
+   "second_engine": "direct gcd over Q for d = 2..120 and resultants inside check_n1_proof.py (steps E1/E2); independent exact corroboration at d = 2..300 by the SQFREE base/extended entries below",
+   "artifacts": [],
+   "docs": [
+    "docs/N1_SQFREE_ALL_D.md (all)",
+    "docs/corollary_surjective_keller_onepage.md §7 I5",
+    "docs/review_packet.md §1 item 4, §5 I5"
+   ]
+  },
+  {
+   "ingredient": "SQFREE base: gcd(p'_d, p''_d) = 1, d = 2..61",
+   "scripts": [
+    "verification_scripts/check_sqfree_holes.py",
+    "verification_scripts/produce_sqfree_reference_base.py"
+   ],
+   "second_engine": "verification_scripts/third_party/a2_sqfree_q.py (A2, fresh primes)",
+   "artifacts": [
+    "artifacts/reference_sqfree_base_2_61.json"
+   ],
+   "docs": [
+    "docs/corollary_surjective_keller_onepage.md §7 I5",
+    "t2-proof/docs/appendices/L_WORKED_EXAMPLES.md L.3"
+   ],
+   "note": "Now also independent corroboration of Theorem N1 (docs/N1_SQFREE_ALL_D.md) at d = 2..61."
+  },
+  {
+   "ingredient": "SQFREE extended: gcd(p'_d, p''_d) = 1, d = 62..300 (239 records)",
+   "scripts": [
+    "verification_scripts/extended/check_sqfree_extended.py",
+    "verification_scripts/extended/verify_sqfree_extended.py"
+   ],
+   "second_engine": "verification_scripts/third_party/pp_mod_sqfree.py (24 primes/d, self-tested)",
+   "artifacts": [
+    "artifacts/sqfree_extended_62_300.json",
+    "artifacts/sqfree_extended_62_300.jsonl",
+    "artifacts/sqfree_extended_mod_crosscheck.jsonl"
+   ],
+   "docs": [
+    "t2-proof/docs/PROOF.md §11 item 3",
+    "t2-proof/docs/appendices/L_WORKED_EXAMPLES.md L.3"
+   ],
+   "note": "Now also independent corroboration of Theorem N1 (docs/N1_SQFREE_ALL_D.md) at d = 62..300."
+  },
+  {
+   "ingredient": "T1 base: Cof_d squarefree, gcd(Cof_d, p'_d) = 1 at odd d = 5..11",
+   "scripts": [
+    "verification_scripts/check_t1_exact.py",
+    "verification_scripts/t1_mod.py",
+    "verification_scripts/partner_count.py",
+    "verification_scripts/partner_count_exact.py"
+   ],
+   "second_engine": "verification_scripts/third_party/a3_t1_modp.py (A3, Sylvester resultant from scratch)",
+   "artifacts": [],
+   "docs": [
+    "docs/corollary_surjective_keller_onepage.md §7 I6",
+    "docs/review_packet.md I6 row"
+   ]
+  },
+  {
+   "ingredient": "T1 extended: same predicates at odd d = 13..25 (bad primes recorded)",
+   "scripts": [
+    "verification_scripts/extended/t1_extended_mod.py",
+    "verification_scripts/extended/verify_t1_extended.py"
+   ],
+   "second_engine": "verification_scripts/third_party/a3_t1_modp.py (cross-tab) ",
+   "artifacts": [
+    "artifacts/t1_extended_odd.json",
+    "artifacts/t1_extended_odd.jsonl"
+   ],
+   "docs": [
+    "t2-proof/docs/PROOF.md §11 item 3",
+    "t2-proof/docs/appendices/L_WORKED_EXAMPLES.md L.3"
+   ]
+  },
+  {
+   "ingredient": "Genuine holes at n = 3, 4 (missed targets)",
+   "scripts": [
+    "verification_scripts/check_sqfree_holes.py",
+    "verification_scripts/check_holes_exact.py"
+   ],
+   "second_engine": null,
+   "artifacts": [],
+   "docs": [
+    "docs/corollary_surjective_keller_onepage.md §1",
+    "docs/review_packet.md holes section"
+   ]
+  },
+  {
+   "ingredient": "Attainment / fiber bijection witnesses",
+   "scripts": [
+    "verification_scripts/check_sheet_and_attainment.py",
+    "verification_scripts/attain_roundtrip.py"
+   ],
+   "second_engine": "verification_scripts/third_party/a5_roundtrip.py (A5)",
+   "artifacts": [],
+   "docs": [
+    "docs/corollary_surjective_keller_onepage.md §3–§4",
+    "docs/review_packet.md I3 row"
+   ]
+  },
+  {
+   "ingredient": "Supplement cross-check (kappa2-unit, supplement replay); S6 eta2-tail integrality (H.44); artifact regeneration tier",
+   "scripts": [
+    "t2-proof/scripts/verify_eta2_integrality.py",
+    "t2-proof/scripts/verify_regeneration.sh",
+    "verification_scripts/check_t2_conventions.py"
+   ],
+   "second_engine": "verification_scripts/third_party/a4_identities.py (A4 overlap)",
+   "artifacts": [
+    "t2-proof/artifacts/boundary_squarefree.json",
+    "t2-proof/artifacts/valuation_lemma.json"
+   ],
+   "docs": [
+    "t2-proof/docs/appendices/H_LOCAL_LIFTS.md (H.44)",
+    "t2-proof/docs/appendices/J_CERTIFICATE_MANIFEST.md"
+   ]
+  },
+  {
+   "ingredient": "Worked examples (numbers the reader can touch)",
+   "scripts": [
+    "t2-proof/scripts/example_finite_d5.py",
+    "t2-proof/scripts/example_ladic_d61.py"
+   ],
+   "second_engine": null,
+   "artifacts": [],
+   "docs": [
+    "t2-proof/docs/appendices/L_WORKED_EXAMPLES.md L.1, L.2"
+   ]
+  },
+  {
+   "ingredient": "Second engine (comprehensive)",
+   "scripts": [
+    "verification_scripts/third_party/run_all.py"
+   ],
+   "second_engine": null,
+   "artifacts": [
+    "verification_scripts/third_party/third_party_log.json"
+   ],
+   "docs": [
+    "t2-proof/docs/PROOF.md §11 item 3",
+    "t2-proof/docs/appendices/L_WORKED_EXAMPLES.md L.3",
+    "t2-proof/docs/appendices/J_CERTIFICATE_MANIFEST.md artifact table"
+   ]
+  }
+ ]
+}
