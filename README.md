@@ -1,4 +1,5 @@
 ## Theorem release (4 Aug 2026): Alpöge's map is not surjective — and surjectivity turns on at n = 5
+[![verify-proof-bundle](https://github.com/dasjoms/jacobian-conjecture-counterexample-exploration/actions/workflows/verify_proof_bundle.yml/badge.svg)](https://github.com/dasjoms/jacobian-conjecture-counterexample-exploration/actions/workflows/verify_proof_bundle.yml)
 
 **The surjectivity conjecture posted in this workspace on 22 Jul 2026 is now a theorem.**
 Everything below this banner remains the original exploration log (21–28 Jul 2026),
