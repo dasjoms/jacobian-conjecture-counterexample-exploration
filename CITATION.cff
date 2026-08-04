@@ -32,7 +32,7 @@ notes: >
   repository owner. Human expert verification invited at the time of release.
   Seed counterexample: L. Alpöge with Fable 5 (Jul 2026); family: A. Gallagher
   (Jul 2026, doi:10.5281/zenodo.21479195).
-# identifiers:
-#   - type: doi
-#     value: 10.5281/zenodo.XXXXXXX
-#     description: "Archived release on Zenodo (concept DOI — always latest version)"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21792329
+    description: "Archived release on Zenodo (concept DOI — always latest version)"
